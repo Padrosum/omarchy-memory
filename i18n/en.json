@@ -1,0 +1,14 @@
+{
+  "title": "Memory",
+  "percent": "%1%",
+  "percent.unknown": "—",
+  "tooltip": "Memory: %1 in use, %2 of %3",
+  "tooltip.unknown": "Memory: no reading yet",
+  "inUse": "In use",
+  "available": "Available",
+  "total": "Total",
+  "swap": "Swap",
+  "swap.value": "%1 / %2",
+  "unavailable": "No reading yet",
+  "hint": "Left click opens this card. The reading refreshes every 2 seconds."
+}

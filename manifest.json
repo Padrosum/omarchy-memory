@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "padros.memory",
+  "name": "Memory",
+  "version": "1.0.0",
+  "author": "padros",
+  "description": "Shows how much memory is in use, and opens a card with the breakdown",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Memory",
+    "description": "Memory in use, with a card for the breakdown",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Bellek",
+  "percent": "%%%1",
+  "percent.unknown": "—",
+  "tooltip": "Bellek: %1 kullanımda, %3 içinden %2",
+  "tooltip.unknown": "Bellek: henüz ölçüm yok",
+  "inUse": "Kullanımda",
+  "available": "Kullanılabilir",
+  "total": "Toplam",
+  "swap": "Takas",
+  "swap.value": "%1 / %2",
+  "unavailable": "Henüz ölçüm yok",
+  "hint": "Sol tık bu kartı açar. Ölçüm 2 saniyede bir yenilenir."
+}
