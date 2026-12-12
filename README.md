@@ -20,3 +20,7 @@ omarchy restart shell
 ```bash
 node Meminfo.test.js
 ```
+
+## License
+
+GNU General Public License, version 3 or later. See `LICENSE`.
