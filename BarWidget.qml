@@ -14,7 +14,9 @@ import "Meminfo.js" as Meminfo
 // widget is on screen, and stops when a fullscreen window covers the bar.
 BarWidget {
   id: root
-  moduleName: "padros.memory"
+  moduleName: "io.github.padrosum.memory"
+  // The bar only reports fullscreen coverage to a third-party widget that asks.
+  readonly property bool acceptsUnderFullscreen: true
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
 
@@ -94,7 +96,7 @@ BarWidget {
   onUnderFullscreenChanged: if (!underFullscreen && visible) memFile.reload()
   onVisibleChanged: if (visible && !underFullscreen) memFile.reload()
 
-  Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
+  Commons.Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
   readonly property string percentText: {
     var _language = Commons.I18n.language

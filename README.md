@@ -1,18 +1,37 @@
 # Memory for the Omarchy bar
 
-An Omarchy shell plugin (`padros.memory`) that shows how much memory is in use.
-
-- **Left click:** a card with a meter, memory in use, available, total, and swap.
-- The bar label is a memory icon and the percentage. It turns the warning color from 75% and the urgent color from 90%.
-
-Usage is `MemTotal` minus `MemAvailable` from `/proc/meminfo`, the same figure `free` prints as used. The file is re-read every 2 seconds while the widget is on screen, and the read pauses while a fullscreen window covers the bar. Strings follow the language chosen under Setup > Region > Language (`en` and `tr` ship with the plugin).
+An Omarchy shell plugin (`io.github.padrosum.memory`) that shows how much memory is in use.
 
 ## Install
 
 ```bash
-git clone https://github.com/Padrosum/omarchy-memory.git ~/.config/omarchy/plugins/padros.memory
-omarchy bar put padros.memory --section right
+git clone https://github.com/Padrosum/omarchy-memory.git ~/.config/omarchy/plugins/io.github.padrosum.memory
+omarchy bar put io.github.padrosum.memory --section right
 omarchy restart shell
+```
+
+## Usage
+
+The bar shows a memory icon and the percentage in use. Left click opens a card with a meter, memory in use, available memory, the total, and swap when swap is present.
+
+The label uses the theme warning color from 75% and the urgent color from 90%. The reading is refreshed every 2 seconds while the widget is on screen, and it pauses while a fullscreen window covers the bar.
+
+## Dependencies
+
+None. The widget reads `/proc/meminfo` inside the running Omarchy shell. It needs Omarchy 4.5 or newer.
+
+## Removal
+
+Take it off the bar:
+
+```bash
+omarchy plugin disable io.github.padrosum.memory
+```
+
+Delete the installed copy:
+
+```bash
+omarchy plugin remove io.github.padrosum.memory
 ```
 
 ## Test

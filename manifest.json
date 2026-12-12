@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "padros.memory",
+  "id": "io.github.padrosum.memory",
   "name": "Memory",
   "version": "1.0.0",
   "author": "padros",
+  "license": "GPL-3.0-or-later",
   "description": "Shows how much memory is in use, and opens a card with the breakdown",
   "kinds": ["bar-widget"],
   "entryPoints": { "barWidget": "BarWidget.qml" },
