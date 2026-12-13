@@ -5,7 +5,7 @@ An Omarchy shell plugin (`io.github.padrosum.memory`) that shows how much memory
 ## Install
 
 ```bash
-git clone https://github.com/Padrosum/omarchy-memory.git ~/.config/omarchy/plugins/io.github.padrosum.memory
+omarchy plugin add https://github.com/Padrosum/omarchy-memory.git --enable
 omarchy bar put io.github.padrosum.memory --section right
 omarchy restart shell
 ```
