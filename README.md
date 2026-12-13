@@ -1,5 +1,9 @@
 # Memory for the Omarchy bar
 
+
+[![Bir kahve ısmarla](https://img.shields.io/badge/Bir%20kahve%20%C4%B1smarla-buymeacoffee.com%2Fpadrosum-ffd400?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/padrosum)
+
+
 An Omarchy shell plugin (`io.github.padrosum.memory`) that shows how much memory is in use.
 
 ## Install
